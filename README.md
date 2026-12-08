@@ -6,8 +6,11 @@
 
 Нужны Git и Node.js 20 или новее. Устанавливать зависимости через `npm install` не требуется.
 
+Для клонирования приватного репозитория Git должен быть авторизован в GitHub.
+Если вы уже вошли через GitHub CLI, настройте Git для HTTPS командой `gh auth setup-git`.
+
 ```bash
-git clone git@github.com:DmitryGavelya/nms-console.git
+git clone https://github.com/DmitryGavelya/nms-console.git
 cd nms-console
 NMS_MODE=demo npm start
 ```
